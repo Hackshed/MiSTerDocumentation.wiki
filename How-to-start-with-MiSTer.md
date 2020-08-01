@@ -6,7 +6,7 @@ In order to get started with the MiSTer platform, there are a few things that wi
 * USB Keyboard (required)
 * HDMI Monitor & HDMI Cable (required)
 * [Cooling](How-to-start-with-MiSTer#3-cooling-fpga) (recommended)
-* Network Connection (recommended) 
+* Network Connection (recommended for initial setup and updates) 
 
 
 
