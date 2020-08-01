@@ -39,7 +39,7 @@ User Manual
 
 Add-Ons
 ---
-*[Addons overview]()
+* [Addons overview]()
 * [How to get boards?](How-to-get-your-own-addon-boards)
 * [SDRAM Board](SDRAM-Board)
   * [ Assembly (DIY) ](SDRAM-Board-Assembly-(DIY))
