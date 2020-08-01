@@ -4,7 +4,7 @@
 * [USB OTG connector or OTG USB hub](How-to-start-with-MiSTer#2-usb-connection)(required)
 * USB Keyboard (required)
 * HDMI Monitor & HDMI Cable (required)
-* [Cooling]() (recommended)
+* [Cooling](How-to-start-with-MiSTer#3-cooling-fpga) (recommended)
 * Network Connection (recommended) 
 
 
