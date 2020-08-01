@@ -45,7 +45,7 @@ You can assemble or purchase this board that provides 7 USB ports available to t
 
 
 
-## 3. Cooling FPGA 
+## 3. Cooling
 
 The hybrid ARM+FPGA chip has been found to get hot even when idling in the core menu, therefore some passive cooling is recommended. The main heat producer in the chip is the integrated dual-core ARM processor producing a constant heat regardless the FPGA core in use. 
 
