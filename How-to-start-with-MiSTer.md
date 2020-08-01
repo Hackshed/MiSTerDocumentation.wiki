@@ -1,10 +1,13 @@
 ## In order to get started with the MiSTer platform, there are a few things that will be required. Optional addons are also available but for the bare minimum setup, you will need the following items :-
 
-* [DE10-Nano board](How-to-start-with-MiSTer#1-usb-connection) (required)
-* [USB connection](How-to-start-with-MiSTer#2-de10-nano) (required)
-* [Cooling](How-to-start-with-MiSTer#4-cooling-fpga) (recommended)
+* DE10-Nano Board with supplied power supply and SD card. (required)
+* USB OTG connector or OTG USB hub(required)
+* USB Keyboard (required)
+* HDMI Monitor & HDMI Cable (required)
+* Cooling (recommended)
+* Network Connection (recommended) 
 
-Obviously, it is assumed you would already have at least a basic HDMI monitor or TV for video and audio output, and a USB keyboard for basic input. 
+
 
 ## 1. DE10-Nano board
 The heart and engine of the whole platform is the **Terasic DE10-Nano** development board, made in Taiwan.
