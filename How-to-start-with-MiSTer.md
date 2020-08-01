@@ -1,7 +1,7 @@
-## You only need 4 things to start with MiSTer:
+## In order to get started with the MiSTer platform, there are a few things that will be required. Optional addons are also available but for the bare minimum setup, you will need the following items :-
 
-* [DE10-Nano board](DE10-Nano-board) (required)
-* [USB connection](How-to-start-with-MiSTer#2-usb-connection) (required)
+* [DE10-Nano board](How-to-start-with-MiSTer#1-usb-connection) (required)
+* [USB connection](How-to-start-with-MiSTer#2-de10-nano) (required)
 * [Cooling](How-to-start-with-MiSTer#4-cooling-fpga) (recommended)
 
 Obviously, it is assumed you would already have at least a basic HDMI monitor or TV for video and audio output, and a USB keyboard for basic input. 
