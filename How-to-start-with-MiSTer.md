@@ -1,4 +1,4 @@
-## In order to get started with the MiSTer platform, there are a few things that will be required. Optional addons are also available but for the bare minimum setup, you will need the following items :-
+## In order to get started with the MiSTer platform, there are a few things that will be required. Optional [addons](How-to-get-your-own-addon-boards) are also available but for the bare minimum setup, you will need the following items :-
 
 * [DE10-Nano Board](How-to-start-with-MiSTer#1-de10-nano-board) with supplied power supply and SD card. (required)
 * [USB OTG connector or OTG USB hub](How-to-start-with-MiSTer#2-usb-connection)(required)
@@ -65,13 +65,5 @@ If you do not use any I/O boards then you are free to choose any fan, but bear i
 
 A large selection of fans can be found on most electronic components sites, such as [Digikey](https://www.digikey.co.uk/products/en/fans-thermal-management/dc-fans/217?FV=38007c%2Cffe000d9%2Cb89e93&quantity=0&ColumnSort=0&page=1&pageSize=25&pkeyword=40mm+fan), Mouser and many others.
 
-## 4. Optional Expansion boards 
 
-Several cores require an external **[SDRAM board](https://github.com/MiSTer-devel/Main_MiSTer/wiki/SDRAM-Board)** expansion to work, since they require more accurate memory timings than the BRAM and DDR3 RAM integrated in the DE10-Nano. As such, it is highly recommended that you build or purchase a SDRAM board to realise the full potential of MiSTer. 
-
-There is also an optional **[I/O board](https://github.com/MiSTer-devel/Main_MiSTer/wiki/IO-Board)** to provide more capabilities like VGA output for old monitors, analog audio, optional audio out, and Buttons/LEDs for external connections to integrate into enclosures. 
-
-This board is fully optional (no core strictly requires it) but it may be convenient to plug audio output outside of HDMI (for example). 
-
-Do note that as of late 2019, you no longer need the I/O board for analog video and audio output, they can be obtained from an inexpensive DAC via **[Direct Video](https://github.com/MiSTer-devel/Main_MiSTer/wiki/Direct-Video)**. 
 
