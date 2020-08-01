@@ -1,6 +1,6 @@
 ## In order to get started with the MiSTer platform, there are a few things that will be required. Optional addons are also available but for the bare minimum setup, you will need the following items :-
 
-* DE10-Nano Board with supplied power supply and SD card. (required)
+* [DE10-Nano Board](/How-to-start-with-MiSTer#1-de10-nano-board) with supplied power supply and SD card. (required)
 * USB OTG connector or OTG USB hub(required)
 * USB Keyboard (required)
 * HDMI Monitor & HDMI Cable (required)
