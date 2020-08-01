@@ -7,7 +7,7 @@ In order to get started with the MiSTer platform, there are a few things that wi
 * HDMI Monitor & HDMI Cable (required)
 * [Cooling](How-to-start-with-MiSTer#3-cooling-fpga) (recommended)
 * Network Connection (recommended for initial setup and updates) 
-
+* Micro SD card reader (required for initial setup)
 
 
 ## 1. DE10-Nano board
